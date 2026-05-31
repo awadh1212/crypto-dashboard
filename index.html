@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Dashboard</title>
+    <!-- This links the Chart.js library so we can draw graphs later -->
+    <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+
+    <h1>Live Crypto Dashboard</h1>
+    
+    <!-- This section will hold our live prices -->
+    <div id="price-container">
+        <p>Loading prices...</p>
+    </div>
+
+    <!-- This element is where our visual chart will be drawn -->
+    <div style="width: 600px; margin: auto;">
+        <canvas id="cryptoChart"></canvas>
+    </div>
+
+    <!-- This links our future JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
